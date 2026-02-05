@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.ipynb_checkpoints/
+projects/*/data/
+projects/*/output/
+!projects/*/data/.keep
+!projects/*/output/.keep
+ai_brain/
